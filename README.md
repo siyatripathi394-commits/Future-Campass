@@ -1,23 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Future Campass
 
-# Run and deploy your AI Studio app
+A modern web project built using Lovable and customized by Siya Tripathi.
 
-This contains everything you need to run your app locally.
+## 👩‍💻 Developer
+**Siya Tripathi**
 
-View your app in AI Studio: https://ai.studio/apps/drive/1rMxGJu85BrCMx4zyhZBgQHNFyA_fD4nl
+## 🚀 Features
+- Responsive UI
+- Modern Design
+- Fast Performance
+- User Friendly Interface
 
-## Run Locally
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript
 
-**Prerequisites:**  Node.js
+## 📌 Note
+This project was customized and managed by Siya Tripathi for learning and development purposes.
 
-
-1. Install dependencies:
-   `npm install`
-2. Copy `.env.example` to `.env` and set your `GEMINI_API_KEY`.
-3. Run the app (starts both vite and the local GenAI proxy server):
-   `npm run dev`
-
-Development notes:
-- The app no longer calls the GenAI SDK from the browser. Instead it POSTs to `/api/genai/generate`, which the local server proxies to the Google GenAI SDK using the `GEMINI_API_KEY` from the environment. This avoids CORS issues and exposing your API key.
+## 🔗 GitHub Profile
+https://github.com/siyatripathi394-commits
