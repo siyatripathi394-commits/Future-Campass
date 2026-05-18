@@ -1,0 +1,7 @@
+{
+  "name": "Future Compass",
+  "description": "Expert guidance for Class 10-12 students. Get personalized career counseling, entrance exam preparation, and make informed decisions about your future.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
